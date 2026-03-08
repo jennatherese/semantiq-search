@@ -1,0 +1,7 @@
+node_modules/
+ai-service/venv/
+.env
+*.pyc
+__pycache__/
+uploads/
+.DS_Store
